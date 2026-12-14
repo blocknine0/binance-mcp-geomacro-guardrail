@@ -27,7 +27,7 @@ Copy `.mcp.json` into Claude Desktop, Claude Code, Codex, Cursor, or VS Code:
 
 Then include `GUARDRAIL.md` in your agent's system prompt or `CLAUDE.md`.
 
-## Pricing (x402 v2 USDC on Base, Polygon, Arc)
+## Pricing (x402 v2 USDC on BNB Smart Chain, Base, Polygon, Arc)
 
 - `FOCUSED`: $0.05 USDC
 - `STANDARD`: $0.15 USDC
