@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "binance-agentic": {
+      "type": "http",
+      "url": "https://agent.binance.com/mcp/agentic"
+    },
+    "geomacro-risk-gate": {
+      "command": "npx",
+      "args": ["-y", "geomacro-risk-gate-mcp"]
+    }
+  }
+}
